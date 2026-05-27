@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600;700&display=swap');
+
+:root {
+    /* Background */
+    --color-bg-primary: #F8F9FB;
+    --color-bg-secondary: #F1F3F6;
+    --color-surface: #FFFFFF;
+
+    /* Primary Red */
+    --color-primary: #D94B4B;
+    --color-primary-hover: #C73E3E;
+    --color-primary-active: #AF3434;
+
+    /* Accent */
+    --color-accent: #F05454;
+
+    /* Text */
+    --color-text-primary: #222222;
+    --color-text-muted: #8B9099;
+    --color-text-white: #FFFFFF;
+    --color-text-placeholder: #9CA3AF;
+
+    /* Border */
+    --color-border: #D8DCE3;
+
+    /* State */
+    --color-success: #34B27B;
+    --color-warning: #F4B740;
+    --color-danger: #E05252;
+    --color-info: #5C7AEA;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    color: var(--primary-text);
+    background-color: var(--main-color);
+    overflow-x: hidden;
+}
