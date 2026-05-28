@@ -10,6 +10,7 @@
     --color-primary: #D94B4B;
     --color-primary-hover: #C73E3E;
     --color-primary-active: #AF3434;
+    --color-primary-shadow: rgba(175, 52, 52, 0.15);
 
     /* Accent */
     --color-accent: #F05454;
@@ -21,19 +22,26 @@
     --color-text-placeholder: #9CA3AF;
 
     /* Border */
-    --color-border: #D8DCE3;
+    --color-border: #b9bdc3;
 
     /* State */
     --color-success: #34B27B;
     --color-warning: #F4B740;
     --color-danger: #E05252;
     --color-info: #5C7AEA;
+
+    /* Font */
+    --font-family: 'Titillium Web', sans-serif;
+    --font-size-sm: 0.750rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.5rem;
+    --font-size-sl: 3rem;
 }
 
 body {
     font-family: var(--font-family);
     font-size: var(--font-size-base);
     color: var(--primary-text);
-    background-color: var(--main-color);
-    overflow-x: hidden;
+    background-color: var(--color-bg-primary);
 }
